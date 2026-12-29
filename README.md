@@ -1,0 +1,135 @@
+# Cool4All — Open-Source Thermoelectric Water-Cooled Mattress System
+
+![Status: Prototype / Pre-CNC Fab](https://img.shields.io/badge/status-prototype%20%2F%20pre--CNC%20fab-orange)
+![Power: 12V 10A SMPS](https://img.shields.io/badge/power-12V%2010A%20(120W)%20SMPS-blue)
+![Cold Block: 6061-T6 CNC](https://img.shields.io/badge/cold%20block-6061--T6%202--piece%20CNC-lightgrey)
+![Hardware License: CC BY-SA 4.0](https://img.shields.io/badge/hardware-CC%20BY--SA%204.0-green)
+![Software License: MIT](https://img.shields.io/badge/software-MIT-yellow)
+
+A reproducible, open-source closed-loop **Peltier water-cooled mattress chiller** powered by a `12V 10A` SMPS, circulating chilled water through silicone tubing using a **`~1 W` `3V–6V DC` micro pump** and a custom **2-piece 6061-T6 CNC aluminum water block** with wide `10 mm` serpentine channels.
+
+<!-- Add real hero photo/render here once uploaded to images/:
+![Assembled Cool4All system overview](images/cnc-block-exploded-render.png)
+-->
+
+> **Safety First:** This build uses **230V AC mains wiring** on screw terminals alongside a water loop. Always read [docs/04-electrical-wiring-and-safety.md](docs/04-electrical-wiring-and-safety.md) before wiring anything. **Never** connect the unlabelled `3V–6V DC` mini submersible pump directly to `230V AC` or straight to the `12V` SMPS rail.
+
+---
+
+## Why This Project Exists
+
+Commercial active water-cooled beds routinely cost hundreds to thousands of dollars. On a warm mattress, trapped body heat pushes skin-pocket temperatures to **`33 °C–36 °C`**. Because water transfers heat roughly **25× faster than air**, holding circulated water just **`2 °C–4 °C` below room temperature** feels dramatically cooler against your back—without needing ice or complex compressor plumbing.
+
+Most DIY Peltier builds stall on two hidden traps:
+1. **Bare submerged fins** (`v0`) put live electronics and foam seams directly above water.
+2. **Narrow generic water blocks** choke low-head hobby pumps, forcing builders into **`15 W–18 W` AC pumps** whose submerged motor heat cancels out most of a single `TEC1-12706`'s cooling capacity.
+
+**Cool4All v1** solves both by pairing a **`~1 W` low-head DC pump** with a sealed **2-piece CNC aluminum block** featuring **three `10 mm`-wide serpentine channels** for low flow resistance and clean thermal isolation.
+
+---
+
+## System Diagrams
+
+### Hydronic Loop & Cooling Stack Cross-Section
+![Closed-loop hydronic flow and cooling stack cross-section](hardware/diagrams/hydronic-flow-and-stack.svg)
+
+### AC-to-DC Electrical Wiring Diagram
+![Complete AC-to-DC electrical wiring diagram](hardware/diagrams/electrical-wiring-diagram.svg)
+
+---
+
+## At-a-Glance Specifications
+
+| Parameter | Specification | Notes |
+| :--- | :--- | :--- |
+| **Thermoelectric Module** | `1× TEC1-12706` (`40 × 40 × 3.8 mm`) | `12V DC`, `~6A` max (`~60W`), `~25–35W` est. net cooling (sealed block) |
+| **Power Supply** | VMG Gold `12V 10A` (`120W`) slim metal SMPS | `180–264V AC 50/60 Hz`, BIS marked; `~6.3A` load (`~63%` utilization) |
+| **Hot-Side Rejection** | Extruded aluminum heatsink (`~100×98×24 mm` ref.) + `12V` fan | `~90×90×25 mm` BOM ref. + wire guard (`TODO`: verify exact size w/ calipers) |
+| **Custom CNC Water Block** | `56 × 56 mm` 2-piece **Aluminum 6061-T6** (`As-Machined`) | `12 mm` base (`3 mm` floor) / `8 mm` lid; `3× 10 mm` channels (`9 mm` deep) |
+| **Sealing & Fasteners** | `48 mm ID × 2.0 mm CS` NBR/silicone O-ring + `4× M3×12` SS | `25.0%` compression; `2×` brass barbs (`G1/8"` or `M8×1.25`, **`TODO`** lock) |
+| **Circulation Pump** | `3V–6V DC` micro submersible (`130–220 mA`, `~1 W`) | `80–120 L/h`, `~7.5 mm` OD side outlet, `40–110 cm` max lift |
+| **Pump Power** | `LM2596` buck at `5.0V` *(rec.)* or spare `5V` USB | Temporary alt: `2×` identical pumps in series (stall/imbalance caveat) |
+| **Reservoir & Tubing** | `1.0L–1.5L` insulated PP tank + `~8–10 m` silicone coil | `6 mm` ID kink-resistant clear tubing; keep tank at mattress height |
+| **Target ΔT *(Theoretical)*** | `~2–4 °C` loaded / `~4–7 °C` idle tank / `~10–18 °C` dry | Measured test data: **`TBD`** ([docs/06](docs/06-benchmarks-and-test-logs.md)) |
+
+---
+
+## Estimated Cost Summary *(From BOM CSV)*
+
+Computed directly from [hardware/bom/DIY_Peltier_Water_Cooled_Bed_BOM.csv](hardware/bom/DIY_Peltier_Water_Cooled_Bed_BOM.csv) (17 items; avg `~₹93.60 / USD`):
+
+| Subsystem | Items | Est. USD | Est. INR | Share | Status Summary |
+| :--- | :---: | :---: | :---: | :---: | :--- |
+| Custom Mechanical (CNC) | 2 | `$38.00` | `₹3,557` | `55.8%` | Pending fab *(quote est., excl. freight/duty)* |
+| Thermal & Cooling | 5 | `$9.15` | `₹857` | `13.4%` | Ordered / In hand |
+| Power & Control | 3 | `$7.95` | `₹744` | `11.7%` | 2 in hand, 1 local (`LM2596`) |
+| Hydronic Loop | 3 | `$7.55` | `₹707` | `11.1%` | Ordered / In hand |
+| Sealing & Fasteners | 4 | `$5.50` | `₹514` | `8.1%` | 1 in hand, 3 local (barbs, O-ring, M3) |
+| **Total (`v1` CNC Build)** | **17** | **`$68.15`** | **`₹6,379`** | **`100.0%`** | **11 in hand (`$24.80`) · 4 local (`$5.35`) · 2 CNC (`$38.00`)** |
+
+*Note: Off-the-shelf subtotal (excluding custom CNC block) is **`$30.15 USD / ₹2,822 INR`**. CNC estimates exclude international shipping, customs duties/IGST, and courier clearance fees—see [docs/02-bom-and-sourcing.md](docs/02-bom-and-sourcing.md).*
+
+---
+
+## `v0` Submerged-Fin Test Rig vs. `v1` CNC Cold Block
+
+| Feature | Track A: `v0` Submerged-Fin Rig | Track B: `v1` Custom CNC Water Block |
+| :--- | :--- | :--- |
+| **Machining Required** | None (kit small heatsink dipped in tank) | 2-piece `6061-T6` 3-axis CNC (`Base` + `Lid`) |
+| **Water / Electronics Separation** | Electronics sit above slotted container lid | Fully sealed internal loop separated from Peltier |
+| **Splash / Condensation Risk** | Higher (open lid seam over fins) | Lower (O-ring + PTFE-sealed brass barbs) |
+| **Flow Path Across Cold Side** | Return tube aimed at bare fins | Forced flow across `3× 10 mm` serpentine channels |
+| **Pump Compatibility** | Works with `~1 W` `3V–6V DC` pump | Specifically tuned for `~1 W` `3V–6V DC` pump |
+| **Est. Net Cooling *(Theoretical)*** | `~20–30 W` (`~2–4 °C` bed drop target) | `~25–35 W` (stronger thermal contact) |
+| **Off-the-Shelf Cost Est.** | `~$30.15` (`~₹2,822`) | `~$68.15` (`~₹6,379`, incl. preliminary CNC est.) |
+
+---
+
+## Quick Navigation
+
+| Section | Link | Description |
+| :--- | :--- | :--- |
+| **Docs Handbook** | [docs/README.md](docs/README.md) | Complete index for all guides |
+| **01 — Physics** | [docs/01-overview-and-physics.md](docs/01-overview-and-physics.md) | Thermal tradeoffs, pump heat-dump trap & channel sizing |
+| **02 — BOM & Sourcing** | [docs/02-bom-and-sourcing.md](docs/02-bom-and-sourcing.md) | Full 17-item BOM, status split, global equivalents & duty notes |
+| **03 — CAD & CNC Guide** | [docs/03-cad-and-cnc-guide.md](docs/03-cad-and-cnc-guide.md) | Autodesk Fusion walkthrough, caliper checklist & STEP export |
+| **04 — Wiring & Safety** | [docs/04-electrical-wiring-and-safety.md](docs/04-electrical-wiring-and-safety.md) | 230V AC mains, 3-sec polarity check & pump voltage safety |
+| **05 — Assembly & Testing** | [docs/05-assembly-and-testing.md](docs/05-assembly-and-testing.md) | Track A (`v0`) + Track B (`v1`), leak test & 3-stage test |
+| **06 — Benchmarks & Logs** | [docs/06-benchmarks-and-test-logs.md](docs/06-benchmarks-and-test-logs.md) | Theoretical targets vs. `TBD` measured results & CSV schema |
+| **07 — Troubleshooting** | [docs/07-troubleshooting-and-faq.md](docs/07-troubleshooting-and-faq.md) | Fix-and-verify table & common maker FAQs |
+| **08 — Roadmap** | [docs/08-roadmap.md](docs/08-roadmap.md) | `v2` PID, ESP32/XIAO, MOSFET PWM, custom PCB & enclosure |
+| **CAD Spec & Params** | [hardware/cad/README.md](hardware/cad/README.md) · [parameters.csv](hardware/cad/parameters.csv) | Manufacturing callouts, PCBWay settings & Fusion parameters |
+| **Log Template & Plotter** | [data/test_log_template.csv](data/test_log_template.csv) · [tools/plot_thermal_log.py](tools/plot_thermal_log.py) | Ready-to-log CSV schema & ΔT plotting script |
+| **Images Checklist** | [images/README.md](images/README.md) | Planned build photos and CAD renders |
+
+---
+
+## Repository Structure
+
+```text
+cool4all/
+├── README.md
+├── LICENSE                 # MIT License (scripts under tools/)
+├── LICENSE-HARDWARE        # CC BY-SA 4.0 (CAD, diagrams & docs)
+├── CONTRIBUTING.md
+├── .gitignore
+├── hardware/
+│   ├── bom/                # DIY_Peltier_Water_Cooled_Bed_BOM.csv
+│   ├── cad/                # README.md, parameters.csv (+ TODO .step/.f3d/.pdf)
+│   └── diagrams/           # Self-contained SVG schematics
+├── docs/                   # 01–08 build, physics, safety & troubleshooting guides
+├── data/                   # test_log_template.csv
+├── tools/                  # plot_thermal_log.py & requirements.txt
+└── images/                 # Planned photos/renders checklist
+```
+
+## Open-Source Fabrication Note
+
+The 2-piece CNC water block (`WaterBlock_Base.step` and `WaterBlock_Lid.step`) is designed for standard single-sided 3-axis CNC milling with **no tight-tolerance upcharges**, no anodizing, and standard `R2.5 mm` / `R1.5 mm` fillets—making it compatible with any local machine shop or online CNC service such as PCBWay. Exact PCBWay Quote IDs are marked `TODO` pending final caliper checks and thread selection (`G1/8"` vs `M8×1.25`).
+
+## License & Contributing
+
+- **Software & scripts (`tools/`):** [MIT License](LICENSE)
+- **Hardware, CAD, diagrams & docs (`hardware/`, `docs/`, `data/`, `images/`):** [CC BY-SA 4.0](LICENSE-HARDWARE)
+- **Contributions:** Bug fixes, real thermal benchmark CSVs, CAD tweaks, pump tests, and regional wiring guides are welcome—see [CONTRIBUTING.md](CONTRIBUTING.md).
+- **Repository:** <https://github.com/Yeeyash/cool4all.git>

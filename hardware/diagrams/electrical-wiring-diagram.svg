@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 660" width="1120" height="660" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arrRed" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#dc2626"/>
+    </marker>
+    <marker id="arrBlk" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#1e293b"/>
+    </marker>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1120" height="660" fill="#f8fafc" rx="12"/>
+  <rect x="12" y="12" width="1096" height="636" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" rx="10"/>
+
+  <!-- Header -->
+  <text x="36" y="48" font-size="20" font-weight="700" fill="#0f172a">Complete AC-to-DC Electrical Wiring Diagram (VMG Gold 12V 10A SMPS)</text>
+  <text x="36" y="70" font-size="12.5" fill="#475569">India 230V AC 50 Hz 3-pin plug standard shown. Unplug from wall before making or adjusting ANY screw-terminal connection.</text>
+
+  <!-- DANGER BANNER -->
+  <rect x="36" y="86" width="1048" height="44" fill="#fef2f2" stroke="#dc2626" stroke-width="2" rx="6"/>
+  <text x="560" y="106" font-size="12.5" font-weight="700" fill="#991b1b" text-anchor="middle">⚠ CRITICAL SAFETY WARNING: NEVER wire the unlabelled 3V–6V DC mini submersible pump to 230V AC mains OR directly to the 12V SMPS rail.</text>
+  <text x="560" y="122" font-size="11" fill="#7f1d1d" text-anchor="middle">Direct 230V AC destroys the pump and electrifies the tank water. Direct 12V DC over-volts &amp; overheats a single pump. Use a 5V buck converter or 5V USB supply.</text>
+
+  <!-- ==================== 230V AC WALL PLUG (LEFT) ==================== -->
+  <rect x="38" y="192" width="150" height="170" fill="#fff7ed" stroke="#c2410c" stroke-width="2" rx="8"/>
+  <text x="113" y="218" font-size="12.5" font-weight="700" fill="#9a3412" text-anchor="middle">230V AC Wall Plug</text>
+  <text x="113" y="234" font-size="10.5" fill="#9a3412" text-anchor="middle">Indian 3-Pin 6A</text>
+  <!-- Big Earth Pin Top -->
+  <circle cx="113" cy="264" r="11" fill="#e2e8f0" stroke="#16a34a" stroke-width="2.5"/>
+  <text x="113" y="268" font-size="10" font-weight="700" fill="#15803d" text-anchor="middle">⏚</text>
+  <!-- Left N Pin, Right L Pin -->
+  <circle cx="81" cy="306" r="9" fill="#e2e8f0" stroke="#0f172a" stroke-width="2"/>
+  <text x="81" y="310" font-size="9.5" font-weight="700" fill="#0f172a" text-anchor="middle">N</text>
+  <circle cx="145" cy="306" r="9" fill="#e2e8f0" stroke="#dc2626" stroke-width="2"/>
+  <text x="145" y="310" font-size="9.5" font-weight="700" fill="#dc2626" text-anchor="middle">L</text>
+  <text x="113" y="335" font-size="9.5" fill="#475569" text-anchor="middle">3-Core 0.75 sq mm</text>
+  <text x="113" y="349" font-size="9.5" fill="#475569" text-anchor="middle">Pre-molded: Brn/Blu/Grn</text>
+
+  <!-- AC Wires to SMPS 3-screw block -->
+  <!-- Live (Red/Brown) -->
+  <path d="M188,236 L340,236" fill="none" stroke="#dc2626" stroke-width="3.2"/>
+  <text x="264" y="229" font-size="10" font-weight="700" fill="#b91c1c" text-anchor="middle">Red / Brown → L (Live)</text>
+  <!-- Neutral (Black/Blue) -->
+  <path d="M188,278 L340,278" fill="none" stroke="#1e293b" stroke-width="3.2"/>
+  <text x="264" y="271" font-size="10" font-weight="700" fill="#0f172a" text-anchor="middle">Black / Blue → N (Neutral)</text>
+  <!-- Earth (Green) -->
+  <path d="M188,320 L340,320" fill="none" stroke="#16a34a" stroke-width="3.2"/>
+  <text x="264" y="313" font-size="10" font-weight="700" fill="#15803d" text-anchor="middle">Green → ⏚ (Earth)</text>
+
+  <!-- ==================== SMPS UNIT (CENTER) ==================== -->
+  <rect x="340" y="176" width="234" height="224" fill="#e2e8f0" stroke="#334155" stroke-width="2.5" rx="8"/>
+  <text x="457" y="202" font-size="13.5" font-weight="700" fill="#0f172a" text-anchor="middle">VMG Gold 12V 10A SMPS</text>
+  <text x="457" y="218" font-size="10.5" fill="#475569" text-anchor="middle">120W • 180–264V AC • BIS Marked</text>
+  <text x="457" y="388" font-size="10" font-weight="600" fill="#334155" text-anchor="middle">Keep Elevated &amp; Dry Away From Tank</text>
+
+  <!-- 3-Screw AC Input Block -->
+  <rect x="340" y="224" width="44" height="108" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+  <circle cx="358" cy="236" r="6" fill="#cbd5e1" stroke="#0f172a" stroke-width="1.3"/>
+  <text x="374" y="240" font-size="10" font-weight="700" fill="#991b1b">L</text>
+  <circle cx="358" cy="278" r="6" fill="#cbd5e1" stroke="#0f172a" stroke-width="1.3"/>
+  <text x="374" y="282" font-size="10" font-weight="700" fill="#0f172a">N</text>
+  <circle cx="358" cy="320" r="6" fill="#cbd5e1" stroke="#0f172a" stroke-width="1.3"/>
+  <text x="374" y="324" font-size="10" font-weight="700" fill="#15803d">⏚</text>
+  <text x="394" y="274" font-size="9.5" font-weight="700" fill="#991b1b">3-Screw</text>
+  <text x="394" y="287" font-size="9.5" fill="#991b1b">AC IN</text>
+
+  <!-- 4-Screw DC Output Block -->
+  <rect x="528" y="222" width="46" height="132" fill="#f1f5f9" stroke="#334155" stroke-width="1.5"/>
+  <circle cx="556" cy="240" r="6" fill="#fca5a5" stroke="#991b1b" stroke-width="1.3"/>
+  <text x="533" y="244" font-size="9.5" font-weight="700" fill="#b91c1c">+V</text>
+  <circle cx="556" cy="272" r="6" fill="#fca5a5" stroke="#991b1b" stroke-width="1.3"/>
+  <text x="533" y="276" font-size="9.5" font-weight="700" fill="#b91c1c">+V</text>
+  <circle cx="556" cy="304" r="6" fill="#94a3b8" stroke="#0f172a" stroke-width="1.3"/>
+  <text x="533" y="308" font-size="9.5" font-weight="700" fill="#0f172a">-V</text>
+  <circle cx="556" cy="336" r="6" fill="#94a3b8" stroke="#0f172a" stroke-width="1.3"/>
+  <text x="533" y="340" font-size="9.5" font-weight="700" fill="#0f172a">-V</text>
+  <text x="519" y="284" font-size="9.5" font-weight="700" fill="#0f172a" text-anchor="end">4-Screw</text>
+  <text x="519" y="297" font-size="9.5" fill="#334155" text-anchor="end">12V DC</text>
+
+  <!-- ==================== 12V LOADS (RIGHT) ==================== -->
+  <!-- Peltier TEC1-12706 -->
+  <rect x="748" y="160" width="320" height="72" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2" rx="8"/>
+  <text x="908" y="185" font-size="13" font-weight="700" fill="#1e3a8a" text-anchor="middle">TEC1-12706 Peltier Module</text>
+  <text x="908" y="203" font-size="11" fill="#1e40af" text-anchor="middle">12V DC • ~6 A max (~60 W)</text>
+  <text x="908" y="220" font-size="9.5" fill="#475569" text-anchor="middle">Run 3-sec polarity check before pasting!</text>
+  <!-- Peltier Wires -->
+  <path d="M562,240 L638,240 L638,184 L748,184" fill="none" stroke="#dc2626" stroke-width="3"/>
+  <path d="M562,304 L654,304 L654,210 L748,210" fill="none" stroke="#1e293b" stroke-width="3"/>
+  <text x="712" y="178" font-size="9.5" font-weight="700" fill="#b91c1c">Red (+)</text>
+  <text x="712" y="224" font-size="9.5" font-weight="700" fill="#0f172a">Black (–)</text>
+
+  <!-- Cooling Fan -->
+  <rect x="748" y="256" width="320" height="72" fill="#f0fdf4" stroke="#15803d" stroke-width="2" rx="8"/>
+  <text x="908" y="281" font-size="13" font-weight="700" fill="#166534" text-anchor="middle">12V DC Axial Cooling Fan</text>
+  <text x="908" y="299" font-size="11" fill="#15803d" text-anchor="middle">~90×90×25 mm • ~0.25–0.30 A (~3–4 W)</text>
+  <text x="908" y="316" font-size="9.5" fill="#475569" text-anchor="middle">Snip 2-pin plug, strip 1 cm copper, blow INTO fins</text>
+  <!-- Fan Wires -->
+  <path d="M562,272 L748,272" fill="none" stroke="#dc2626" stroke-width="2.5"/>
+  <path d="M562,336 L678,336 L678,308 L748,308" fill="none" stroke="#1e293b" stroke-width="2.5"/>
+  <text x="712" y="266" font-size="9.5" font-weight="700" fill="#b91c1c">Red (+)</text>
+  <text x="712" y="322" font-size="9.5" font-weight="700" fill="#0f172a">Black (–)</text>
+
+  <!-- ==================== PUMP POWER OPTIONS (BOTTOM) ==================== -->
+  <rect x="38" y="428" width="1044" height="202" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.5" rx="8"/>
+  <text x="58" y="454" font-size="14" font-weight="700" fill="#0f172a">Safe Pump Power Options (3V–6V DC Micro Submersible Pump, 130–220 mA, ~1 W) — Pick ONE</text>
+
+  <!-- Option A: LM2596 Buck Converter (Recommended Single-Plug) -->
+  <rect x="58" y="472" width="322" height="140" fill="#ecfdf5" stroke="#059669" stroke-width="2" rx="7"/>
+  <text x="219" y="494" font-size="12" font-weight="700" fill="#065f46" text-anchor="middle">Option A (Recommended): LM2596 5V Buck</text>
+  <text x="219" y="512" font-size="10.5" fill="#047857" text-anchor="middle">Single-plug build from 12V SMPS rail</text>
+  <text x="76" y="535" font-size="10.2" fill="#0f172a">1. SMPS +V / -V → LM2596 IN+ / IN-</text>
+  <text x="76" y="553" font-size="10.2" fill="#0f172a">2. Dial trimpot to 5.0V with multimeter</text>
+  <text x="76" y="571" font-size="10.2" fill="#0f172a">3. LM2596 OUT+ / OUT- → Pump Red / Black</text>
+  <text x="76" y="594" font-size="9.8" font-weight="600" fill="#065f46">✓ Safe overnight • Keeps Pump 2 as spare</text>
+  <!-- Branch tap hint from SMPS -->
+  <path d="M562,272 L600,272 L600,414 L219,414 L219,472" fill="none" stroke="#dc2626" stroke-width="1.5" stroke-dasharray="5,3"/>
+  <text x="410" y="410" font-size="9.5" fill="#059669" text-anchor="middle">Optional 12V tap to LM2596 IN+/IN- (verify 5.0V OUT before attaching pump!)</text>
+
+  <!-- Option B: Spare 5V USB Charger / Power Bank -->
+  <rect x="400" y="472" width="322" height="140" fill="#eff6ff" stroke="#2563eb" stroke-width="2" rx="7"/>
+  <text x="561" y="494" font-size="12" font-weight="700" fill="#1e3a8a" text-anchor="middle">Option B (Zero Extra Cost): 5V USB</text>
+  <text x="561" y="512" font-size="10.5" fill="#1d4ed8" text-anchor="middle">Phone charger or power bank</text>
+  <text x="418" y="535" font-size="10.2" fill="#0f172a">1. Snip phone end of a spare USB cable</text>
+  <text x="418" y="553" font-size="10.2" fill="#0f172a">2. USB Red (+5V) → Pump Red (+)</text>
+  <text x="418" y="571" font-size="10.2" fill="#0f172a">3. USB Black (GND) → Pump Black (–)</text>
+  <text x="418" y="594" font-size="9.8" font-weight="600" fill="#1e3a8a">✓ Ignore data wires • Tape joint dry</text>
+
+  <!-- Option C: Temporary Series Dual-Pump Test -->
+  <rect x="742" y="472" width="320" height="140" fill="#fffbeb" stroke="#d97706" stroke-width="2" rx="7"/>
+  <text x="902" y="494" font-size="12" font-weight="700" fill="#92400e" text-anchor="middle">Option C (Temp Test Only): 2× Series</text>
+  <text x="902" y="512" font-size="10.5" fill="#b45309" text-anchor="middle">Splits 12V → ~6V per identical pump</text>
+  <text x="760" y="535" font-size="10.2" fill="#0f172a">1. SMPS +V → Pump 1 Red (+)</text>
+  <text x="760" y="553" font-size="10.2" fill="#0f172a">2. Pump 1 Black → Pump 2 Red (dry splice)</text>
+  <text x="760" y="571" font-size="10.2" fill="#0f172a">3. Pump 2 Black → SMPS -V</text>
+  <text x="760" y="594" font-size="9.8" font-weight="600" fill="#92400e">⚠ Stall risk: imbalance can send 8–12V to 1 pump</text>
+
+  <!-- Load budget badge -->
+  <rect x="38" y="378" width="280" height="28" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1" rx="4"/>
+  <text x="178" y="396" font-size="10.5" font-weight="600" fill="#334155" text-anchor="middle">12V Load: ~6.0A + ~0.3A = ~6.3A (63% of 10A)</text>
+</svg>

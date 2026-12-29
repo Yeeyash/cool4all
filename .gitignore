@@ -1,0 +1,44 @@
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Environment & secrets
+.env
+.env.*
+*.local
+
+# Private / raw scratch & chat transcripts (never commit personal context)
+context*.txt
+scratch/
+
+# Autodesk Fusion backups & temporary CAD artifacts
+*.f3d.bak
+*.f3z.bak
+*.bak
+*.lck
+*.lock
+*.tmp
+~*
+
+# Temporary exports & archives
+*.zip
+*.tar.gz
+*.7z
+dist/
+build/
+output/
+
+# Generated plots (keep templates/docs tracked, ignore ad-hoc local renders)
+plots/
+*.plot.png

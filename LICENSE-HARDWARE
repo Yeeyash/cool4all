@@ -1,0 +1,35 @@
+# Hardware & Documentation License
+
+All hardware designs, CAD specifications, parametric dimension tables,
+schematics/diagrams, and written build documentation in this repository
+(including `hardware/`, `docs/`, `data/`, and `images/`) are licensed under
+the **Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)**
+license.
+
+- **License summary:** https://creativecommons.org/licenses/by-sa/4.0/
+- **Full legal code:** https://creativecommons.org/licenses/by-sa/4.0/legalcode
+
+## What This Means
+
+You are free to:
+- **Share** — copy and redistribute the material in any medium or format.
+- **Adapt** — remix, transform, and build upon the material for any purpose,
+  even commercially.
+
+Under the following terms:
+- **Attribution** — give appropriate credit, provide a link to the license, and
+  indicate if changes were made.
+- **ShareAlike** — if you remix, transform, or build upon the material, you must
+  distribute your contributions under the same license as the original.
+
+## Software Exception
+
+Python scripts and software utilities under `tools/` are licensed separately
+under the **MIT License** (see [LICENSE](LICENSE)).
+
+## Safety & Liability Disclaimer
+
+This project involves 230V AC mains wiring, water, and active thermoelectric
+components. All designs and documentation are provided "as is", without warranty
+of any kind. Builders are solely responsible for electrical safety, insulation,
+leak testing, and compliance with local electrical codes.

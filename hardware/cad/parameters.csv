@@ -1,0 +1,36 @@
+Name,Unit,Expression,Value,Component,Status,Description
+Body_Width,mm,56 mm,56.0,Base & Lid,Confirmed,Overall square body width (centered on origin; fits 40x40 mm Peltier + O-ring + screws)
+Body_Length,mm,56 mm,56.0,Base & Lid,Confirmed,Overall square body length (centered on origin)
+Body_Corner_R,mm,4 mm,4.0,Base & Lid,Confirmed,Outer vertical corner fillet radius
+Base_Thickness,mm,12 mm,12.0,WaterBlock_Base,Confirmed,Total base height (9 mm channel depth + 3 mm thermal floor)
+Lid_Thickness,mm,8 mm,8.0,WaterBlock_Lid,Confirmed,Flat sealing lid thickness (sufficient for full barb thread engagement)
+Tab_Thickness,mm,6 mm,6.0,WaterBlock_Base,Confirmed,Flush bottom-face side clamping ears so stock clamping screws reach heatsink threads
+Tab_Outer_R,mm,7 mm,7.0,WaterBlock_Base,Confirmed,Outer radius around each side clamping ear along the X-axis
+Heatsink_Pitch,mm,74 mm (TODO),TBD,WaterBlock_Base,TODO (Measure),Center-to-center distance between the 2 clamping holes on your large heatsink (typically 68-80 mm)
+Clamp_Hole_Dia,mm,4.5 mm (TODO),TBD,WaterBlock_Base,TODO (Measure),Clamping screw/washer-sleeve OD + 0.5 mm clearance (typically 4.5 mm for M4 screws)
+Pocket_Width,mm,36 mm,36.0,WaterBlock_Base,Confirmed,Internal water pocket X width centered on origin
+Pocket_Length,mm,36 mm,36.0,WaterBlock_Base,Confirmed,Internal water pocket Y length centered on origin
+Channel_Depth,mm,9 mm,9.0,WaterBlock_Base,Confirmed,Cut depth of 3-pass serpentine water channel pocket
+Floor_Thickness,mm,Base_Thickness - Channel_Depth,3.0,WaterBlock_Base,Confirmed,Solid aluminum thermal floor directly above the 40x40 mm Peltier cold face
+Rib_Count,ul,2,2,WaterBlock_Base,Confirmed,Number of internal baffle ribs creating a 3-pass S-channel
+Rib_Width,mm,3 mm,3.0,WaterBlock_Base,Confirmed,Width of each internal baffle rib (Rib 1: X=-8..-5 Y=-18..+9; Rib 2: X=+5..+8 Y=-9..+18)
+Rib_Length,mm,27 mm,27.0,WaterBlock_Base,Confirmed,Length of each internal baffle rib inside the 36 mm pocket
+Channel_Width,mm,(Pocket_Width - Rib_Count * Rib_Width) / 3,10.0,WaterBlock_Base,Confirmed,Wide low-resistance flow path tuned for ~1W low-head DC micro pumps
+Inside_Corner_R,mm,2.5 mm,2.5,WaterBlock_Base,Confirmed,Vertical inside corner fillet radius for standard CNC end-mill access
+Rib_End_R,mm,1.5 mm,1.5,WaterBlock_Base,Confirmed,Fillet radius on free ends of both baffle ribs
+Oring_CL_Width,mm,43 mm,43.0,WaterBlock_Base,Confirmed,O-ring groove centerline rectangle X width
+Oring_CL_Length,mm,43 mm,43.0,WaterBlock_Base,Confirmed,O-ring groove centerline rectangle Y length
+Oring_CL_R,mm,8 mm,8.0,WaterBlock_Base,Confirmed,O-ring groove centerline corner radius (centerline perimeter ~158.3 mm)
+Oring_Groove_W,mm,2.6 mm,2.6,WaterBlock_Base,Confirmed,Static gland groove width (offset +1.3 mm / -1.3 mm from centerline)
+Oring_Groove_D,mm,1.5 mm,1.5,WaterBlock_Base,Confirmed,Static gland groove depth (~25% squeeze and ~80.6% fill on 48x2 mm O-ring)
+Oring_Spec_ID,mm,48 mm,48.0,Hardware,Confirmed,Standard 48 mm ID x 2.0 mm CS NBR (70A) or silicone O-ring
+Oring_Spec_CS,mm,2.0 mm,2.0,Hardware,Confirmed,O-ring cross-section diameter
+Lid_Bolt_Offset,mm,23.5 mm,23.5,Base & Lid,Confirmed,4x M3 holes placed at (+-23.5 mm, +-23.5 mm) on a 47x47 mm square
+Base_Tap_Thread,text,M3x0.5,M3x0.5,WaterBlock_Base,Confirmed,4x tapped ISO Metric holes for lid fastening
+Base_Tap_Depth,mm,8 mm,8.0,WaterBlock_Base,Confirmed,Thread depth for M3x0.5 lid bolts (paired with M3 x 12 mm SHCS through 8 mm lid)
+Lid_Clearance_Dia,mm,3.4 mm,3.4,WaterBlock_Lid,Confirmed,M3 through-hole clearance diameter
+Lid_CBore_Dia,mm,6.0 mm,6.0,WaterBlock_Lid,Confirmed,Counterbore diameter for ISO 4762 M3 socket head cap screw
+Lid_CBore_Depth,mm,3.2 mm,3.2,WaterBlock_Lid,Confirmed,Counterbore depth for flush/recessed M3 screw head seating
+Port_In_XY,mm,"(-13, -12)",(-13;-12),WaterBlock_Lid,Confirmed,Inlet barb port center over start of Channel 1 (~35 mm diagonal spacing from outlet)
+Port_Out_XY,mm,"(+13, +12)",(+13;+12),WaterBlock_Lid,Confirmed,Outlet barb port center over end of Channel 3
+Port_Thread,text,G1/8 BSP (8.8 mm drill) OR M8x1.25 (6.8 mm drill),TBD,WaterBlock_Lid,TODO (Lock Before CNC),Match locally sourced brass hose barbs (6 mm barbed tail for 6 mm ID tubing)

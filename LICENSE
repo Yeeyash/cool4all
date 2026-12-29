@@ -1,6 +1,6 @@
 MIT License
 
-Copyright (c) 2026 Yash top "G" Thakare.
+Copyright (c) 2026 Cool4All Contributors
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -19,3 +19,11 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+---
+
+Hardware & Documentation Dual-Licensing Notice:
+The MIT License above applies to scripts and software tooling (for example,
+files under tools/). Mechanical CAD specifications, parametric tables, diagrams,
+and written documentation (under hardware/, docs/, and images/) are licensed
+under CC BY-SA 4.0. See LICENSE-HARDWARE for details.

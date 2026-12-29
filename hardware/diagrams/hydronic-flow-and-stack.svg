@@ -1,0 +1,207 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" width="1120" height="620" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif">
+  <defs>
+    <marker id="arrowBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#0284c7"/>
+    </marker>
+    <marker id="arrowWarm" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#ea580c"/>
+    </marker>
+    <marker id="arrowGray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,1 L9,5 L0,9 z" fill="#475569"/>
+    </marker>
+    <linearGradient id="waterGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#bae6fd" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#7dd3fc" stop-opacity="0.9"/>
+    </linearGradient>
+    <linearGradient id="aluGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#cbd5e1"/>
+      <stop offset="50%" stop-color="#e2e8f0"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </linearGradient>
+    <linearGradient id="tecGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ef4444"/>
+      <stop offset="50%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#3b82f6"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1120" height="620" fill="#f8fafc" rx="12"/>
+  <rect x="12" y="12" width="1096" height="596" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.5" rx="10"/>
+
+  <!-- Header -->
+  <text x="36" y="48" font-size="20" font-weight="700" fill="#0f172a">Closed-Loop Hydronic Flow &amp; Cooling Stack Cross-Section (v1 CNC Block)</text>
+  <text x="36" y="70" font-size="12.5" fill="#475569">All dimensions match hardware/cad/parameters.csv and DIY_Peltier_Water_Cooled_Bed_BOM.csv. Not to exact scale.</text>
+
+  <!-- ==================== LEFT PANEL: HYDRONIC LOOP ==================== -->
+  <rect x="30" y="92" width="545" height="492" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5" rx="8"/>
+  <text x="48" y="118" font-size="14" font-weight="700" fill="#0f172a">A. Closed-Loop Hydronic Circuit (Keep Tank Level With Mattress)</text>
+
+  <!-- Insulated Reservoir Tank -->
+  <rect x="64" y="346" width="188" height="162" fill="#fef3c7" stroke="#b45309" stroke-width="2" rx="6" stroke-dasharray="6,3"/>
+  <text x="158" y="528" font-size="11.5" font-weight="600" fill="#92400e" text-anchor="middle">Foam / Cloth Thermal Wrap</text>
+  <rect x="78" y="362" width="160" height="132" fill="#ffffff" stroke="#475569" stroke-width="2" rx="4"/>
+  <!-- Water inside tank -->
+  <rect x="80" y="400" width="156" height="92" fill="url(#waterGrad)"/>
+  <line x1="80" y1="400" x2="236" y2="400" stroke="#0284c7" stroke-width="1.5"/>
+  <text x="158" y="388" font-size="11" font-weight="600" fill="#334155" text-anchor="middle">1.0–1.5 L PP Reservoir</text>
+  <!-- Submerged Pump -->
+  <rect x="122" y="438" width="58" height="40" fill="#e2e8f0" stroke="#334155" stroke-width="1.8" rx="5"/>
+  <rect x="108" y="452" width="14" height="12" fill="#cbd5e1" stroke="#334155" stroke-width="1.2"/>
+  <text x="151" y="456" font-size="10" font-weight="700" fill="#0f172a" text-anchor="middle">DC Pump</text>
+  <text x="151" y="469" font-size="9" fill="#334155" text-anchor="middle">3–6V (~1W)</text>
+  <text x="98" y="483" font-size="9" fill="#0369a1" text-anchor="middle">Intake</text>
+  <!-- Pump Power Wire out -->
+  <path d="M151,478 L151,488 L222,488 L222,554" fill="none" stroke="#dc2626" stroke-width="2"/>
+  <text x="228" y="556" font-size="10" fill="#b91c1c">5V DC (LM2596 or USB) — NOT 12V / 230V</text>
+
+  <!-- CNC Water Block box in loop -->
+  <rect x="330" y="390" width="184" height="72" fill="url(#aluGrad)" stroke="#334155" stroke-width="2" rx="6"/>
+  <text x="422" y="416" font-size="12" font-weight="700" fill="#0f172a" text-anchor="middle">CNC Water Block (6061-T6)</text>
+  <text x="422" y="433" font-size="10.5" fill="#334155" text-anchor="middle">56×56 mm • 3-Pass 10 mm</text>
+  <text x="422" y="449" font-size="10.5" fill="#334155" text-anchor="middle">Serpentine Channels (9 mm D)</text>
+  <!-- Brass barbs -->
+  <rect x="352" y="376" width="16" height="14" fill="#eab308" stroke="#854d0e" stroke-width="1.2"/>
+  <rect x="476" y="376" width="16" height="14" fill="#eab308" stroke="#854d0e" stroke-width="1.2"/>
+  <text x="360" y="370" font-size="9.5" font-weight="600" fill="#854d0e" text-anchor="middle">IN</text>
+  <text x="484" y="370" font-size="9.5" font-weight="600" fill="#854d0e" text-anchor="middle">OUT</text>
+  <!-- TEC + Heatsink indicator under block -->
+  <rect x="366" y="462" width="112" height="14" fill="url(#tecGrad)" stroke="#334155" stroke-width="1.2"/>
+  <text x="422" y="494" font-size="10" font-weight="600" fill="#1e293b" text-anchor="middle">TEC1-12706 + Hot Heatsink/Fan</text>
+  <text x="422" y="508" font-size="9.5" fill="#64748b" text-anchor="middle">(See detailed cross-section →)</text>
+
+  <!-- Mattress Cooling Pad -->
+  <rect x="112" y="156" width="388" height="106" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2" rx="10"/>
+  <text x="306" y="179" font-size="12.5" font-weight="700" fill="#1e3a8a" text-anchor="middle">Mattress Cooling Pad Coil (~8–10 m Silicone Tube, 6 mm ID)</text>
+  <!-- Serpentine tube inside mattress -->
+  <path d="M472,216 L154,216 C138,216 138,196 154,196 L458,196 C474,196 474,236 458,236 L154,236 C138,236 138,248 154,248 L272,248" fill="none" stroke="#0284c7" stroke-width="5" stroke-linecap="round" opacity="0.85"/>
+  <text x="306" y="278" font-size="10.5" fill="#475569" text-anchor="middle">Body heat load absorbed across mattress surface (~33–36 °C skin → ~22–24 °C target water)</text>
+
+  <!-- Tube 1: Pump side outlet -> Block IN -->
+  <path d="M180,450 L204,450 L204,322 L360,322 L360,372" fill="none" stroke="#0284c7" stroke-width="4" marker-end="url(#arrowBlue)"/>
+  <text x="278" y="314" font-size="10.5" font-weight="600" fill="#0369a1" text-anchor="middle">Pump Outlet (~7.5 mm OD)</text>
+
+  <!-- Tube 2: Block OUT -> Mattress Pad -->
+  <path d="M484,376 L484,216 L474,216" fill="none" stroke="#0284c7" stroke-width="4" marker-end="url(#arrowBlue)"/>
+  <text x="526" y="312" font-size="10.5" font-weight="600" fill="#0369a1" text-anchor="middle" transform="rotate(-90 526 312)">Chilled Supply</text>
+
+  <!-- Tube 3: Mattress Pad -> Tank Return (Warm) -->
+  <path d="M272,248 L128,248 L128,396" fill="none" stroke="#ea580c" stroke-width="4" marker-end="url(#arrowWarm)"/>
+  <text x="86" y="312" font-size="10.5" font-weight="600" fill="#c2410c" text-anchor="middle" transform="rotate(-90 86 312)">Warm Return</text>
+
+  <!-- Level line note -->
+  <line x1="48" y1="300" x2="554" y2="300" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4,4"/>
+  <text x="306" y="296" font-size="9.5" fill="#64748b" text-anchor="middle">Keep pump lift height low (40–110 cm max lift) — place tank on bedside table, NOT on floor</text>
+
+  <!-- ==================== RIGHT PANEL: STACK CROSS-SECTION ==================== -->
+  <rect x="595" y="92" width="495" height="492" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.5" rx="8"/>
+  <text x="613" y="118" font-size="14" font-weight="700" fill="#0f172a">B. Thermal Stack Cross-Section (Water Block on Top)</text>
+
+  <!-- Hose Barbs -->
+  <rect x="742" y="142" width="24" height="32" fill="#eab308" stroke="#854d0e" stroke-width="1.5"/>
+  <rect x="910" y="142" width="24" height="32" fill="#eab308" stroke="#854d0e" stroke-width="1.5"/>
+  <text x="754" y="135" font-size="10" font-weight="700" fill="#854d0e" text-anchor="middle">Brass Barb</text>
+  <text x="922" y="135" font-size="10" font-weight="700" fill="#854d0e" text-anchor="middle">Brass Barb</text>
+  <text x="838" y="156" font-size="9.5" fill="#475569" text-anchor="middle">G1/8" or M8×1.25 (TODO) + PTFE Tape</text>
+
+  <!-- WaterBlock_Lid (8 mm) -->
+  <rect x="706" y="174" width="264" height="38" fill="#cbd5e1" stroke="#334155" stroke-width="2"/>
+  <!-- Barb through-holes in lid -->
+  <rect x="746" y="174" width="16" height="38" fill="#e0f2fe" stroke="#0284c7" stroke-width="1"/>
+  <rect x="914" y="174" width="16" height="38" fill="#e0f2fe" stroke="#0284c7" stroke-width="1"/>
+  <!-- M3 Counterbored lid bolts -->
+  <rect x="716" y="174" width="16" height="14" fill="#64748b" stroke="#1e293b" stroke-width="1"/>
+  <rect x="720" y="188" width="8" height="44" fill="#64748b" stroke="#1e293b" stroke-width="1"/>
+  <rect x="944" y="174" width="16" height="14" fill="#64748b" stroke="#1e293b" stroke-width="1"/>
+  <rect x="948" y="188" width="8" height="44" fill="#64748b" stroke="#1e293b" stroke-width="1"/>
+  <text x="698" y="197" font-size="10.5" font-weight="700" fill="#1e293b" text-anchor="end">Lid (8 mm)</text>
+
+  <!-- O-Ring seats -->
+  <circle cx="737" cy="212" r="5" fill="#0f172a"/>
+  <circle cx="939" cy="212" r="5" fill="#0f172a"/>
+  <text x="698" y="216" font-size="10" fill="#0f172a" text-anchor="end">O-Ring 48×2</text>
+
+  <!-- WaterBlock_Base (12 mm: 9 mm pocket + 3 mm floor) -->
+  <rect x="706" y="212" width="264" height="58" fill="#94a3b8" stroke="#334155" stroke-width="2"/>
+  <!-- Side clamping tabs (6 mm thick flush at bottom) -->
+  <rect x="652" y="241" width="54" height="29" fill="#94a3b8" stroke="#334155" stroke-width="2"/>
+  <rect x="970" y="241" width="54" height="29" fill="#94a3b8" stroke="#334155" stroke-width="2"/>
+  <!-- 3-pass serpentine water channel cross-section (3x 10 mm channels, 2x 3 mm ribs) -->
+  <rect x="748" y="212" width="46" height="42" fill="#38bdf8" stroke="#0369a1" stroke-width="1.2"/>
+  <rect x="815" y="212" width="46" height="42" fill="#38bdf8" stroke="#0369a1" stroke-width="1.2"/>
+  <rect x="882" y="212" width="46" height="42" fill="#38bdf8" stroke="#0369a1" stroke-width="1.2"/>
+  <text x="771" y="237" font-size="9.5" font-weight="700" fill="#0c4a6e" text-anchor="middle">10 mm</text>
+  <text x="838" y="237" font-size="9.5" font-weight="700" fill="#0c4a6e" text-anchor="middle">10 mm</text>
+  <text x="905" y="237" font-size="9.5" font-weight="700" fill="#0c4a6e" text-anchor="middle">10 mm</text>
+  <text x="804" y="235" font-size="8.5" font-weight="700" fill="#0f172a" text-anchor="middle">3</text>
+  <text x="871" y="235" font-size="8.5" font-weight="700" fill="#0f172a" text-anchor="middle">3</text>
+  <text x="644" y="259" font-size="10" font-weight="700" fill="#1e293b" text-anchor="end">6 mm</text>
+  <text x="1032" y="259" font-size="10" fill="#334155">Base (12 mm)</text>
+  <text x="838" y="266" font-size="9" font-weight="700" fill="#0f172a" text-anchor="middle">3 mm Solid Thermal Floor (As-Machined, NO Anodizing)</text>
+
+  <!-- GD66 Thermal Paste thin line (Cold) -->
+  <rect x="742" y="270" width="192" height="4" fill="#e2e8f0" stroke="#64748b" stroke-width="0.6"/>
+
+  <!-- White Insulation Foam Gasket surrounding Peltier -->
+  <rect x="652" y="274" width="90" height="24" fill="#fefce8" stroke="#ca8a04" stroke-width="1.5"/>
+  <rect x="934" y="274" width="90" height="24" fill="#fefce8" stroke="#ca8a04" stroke-width="1.5"/>
+  <text x="697" y="290" font-size="9.5" font-weight="600" fill="#854d0e" text-anchor="middle">Foam Gasket</text>
+  <text x="979" y="290" font-size="9.5" font-weight="600" fill="#854d0e" text-anchor="middle">Foam Gasket</text>
+
+  <!-- TEC1-12706 Peltier (40x40x3.8 mm) -->
+  <rect x="742" y="274" width="192" height="24" fill="url(#tecGrad)" stroke="#1e293b" stroke-width="1.8"/>
+  <text x="838" y="290" font-size="10.5" font-weight="700" fill="#0f172a" text-anchor="middle">TEC1-12706 (40×40×3.8 mm)</text>
+  <text x="748" y="284" font-size="8.5" font-weight="700" fill="#1e3a8a">COLD</text>
+  <text x="902" y="295" font-size="8.5" font-weight="700" fill="#7f1d1d">HOT</text>
+
+  <!-- GD66 Thermal Paste thin line (Hot) -->
+  <rect x="742" y="298" width="192" height="4" fill="#e2e8f0" stroke="#64748b" stroke-width="0.6"/>
+
+  <!-- Large Aluminum Finned Heatsink -->
+  <rect x="632" y="302" width="412" height="18" fill="#cbd5e1" stroke="#334155" stroke-width="1.8"/>
+  <!-- Fins -->
+  <g fill="#cbd5e1" stroke="#334155" stroke-width="1">
+    <rect x="638" y="320" width="12" height="58"/>
+    <rect x="664" y="320" width="12" height="58"/>
+    <rect x="690" y="320" width="12" height="58"/>
+    <rect x="716" y="320" width="12" height="58"/>
+    <rect x="742" y="320" width="12" height="58"/>
+    <rect x="768" y="320" width="12" height="58"/>
+    <rect x="794" y="320" width="12" height="58"/>
+    <rect x="820" y="320" width="12" height="58"/>
+    <rect x="846" y="320" width="12" height="58"/>
+    <rect x="872" y="320" width="12" height="58"/>
+    <rect x="898" y="320" width="12" height="58"/>
+    <rect x="924" y="320" width="12" height="58"/>
+    <rect x="950" y="320" width="12" height="58"/>
+    <rect x="976" y="320" width="12" height="58"/>
+    <rect x="1002" y="320" width="12" height="58"/>
+    <rect x="1028" y="320" width="12" height="58"/>
+  </g>
+  <text x="838" y="315" font-size="10.5" font-weight="700" fill="#0f172a" text-anchor="middle">Hot-Side Extruded Heatsink (~100×98×24 mm, BOM ref.)</text>
+
+  <!-- Clamping screws + black plastic insulating washers -->
+  <rect x="669" y="233" width="20" height="8" fill="#0f172a"/>
+  <rect x="675" y="241" width="8" height="79" fill="#475569" stroke="#0f172a" stroke-width="0.9"/>
+  <rect x="987" y="233" width="20" height="8" fill="#0f172a"/>
+  <rect x="993" y="241" width="8" height="79" fill="#475569" stroke="#0f172a" stroke-width="0.9"/>
+  <text x="679" y="226" font-size="9" font-weight="600" fill="#0f172a" text-anchor="middle">Plastic Washer</text>
+  <text x="997" y="226" font-size="9" font-weight="600" fill="#0f172a" text-anchor="middle">Plastic Washer</text>
+
+  <!-- Fan + Grill -->
+  <rect x="698" y="384" width="280" height="44" fill="#334155" stroke="#0f172a" stroke-width="2" rx="4"/>
+  <text x="838" y="405" font-size="12" font-weight="700" fill="#f8fafc" text-anchor="middle">12V DC Axial Fan (~90×90×25 mm)</text>
+  <text x="838" y="421" font-size="10" fill="#cbd5e1" text-anchor="middle">+ Chrome Wire Finger Guard (Blows Air INTO Fins ↑)</text>
+
+  <!-- Airflow arrows -->
+  <path d="M740,468 L740,434" fill="none" stroke="#ea580c" stroke-width="2.5" marker-end="url(#arrowWarm)"/>
+  <path d="M838,468 L838,434" fill="none" stroke="#ea580c" stroke-width="2.5" marker-end="url(#arrowWarm)"/>
+  <path d="M936,468 L936,434" fill="none" stroke="#ea580c" stroke-width="2.5" marker-end="url(#arrowWarm)"/>
+  <text x="838" y="485" font-size="10.5" font-weight="600" fill="#c2410c" text-anchor="middle">~80–100 W Waste Heat Rejected to Room Air (40–55 °C Hot Side)</text>
+
+  <!-- Callout Box at bottom right -->
+  <rect x="618" y="502" width="448" height="66" fill="#eef2ff" stroke="#6366f1" stroke-width="1.2" rx="6"/>
+  <text x="632" y="522" font-size="11" font-weight="700" fill="#312e81">Key Design Rules</text>
+  <text x="632" y="539" font-size="10" fill="#3730a3">• Black plastic washers thermally isolate clamping screws from the cold block.</text>
+  <text x="632" y="555" font-size="10" fill="#3730a3">• Foam gasket blocks hot-to-cold air bridging; apply thin even GD66 paste both sides.</text>
+</svg>
