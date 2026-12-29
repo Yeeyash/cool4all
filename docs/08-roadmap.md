@@ -5,7 +5,7 @@ Once **v1** (sealed 2-piece CNC water block + manual SMPS power) is fabricated, 
 | Priority | Upgrade | Description | Open Hardware Benefit |
 | :---: | :--- | :--- | :--- |
 | **1** | **Benchmarks & Real Thermal Logs** | Complete `v0` and `v1` overnight runs and publish CSV logs + Delta-T plots via `tools/plot_thermal_log.py` | Validates real-world cooling vs. theoretical targets |
-| **2** | **Lock & Upload Native CAD / Drawings** | Finalize caliper measurements (`Heatsink_Pitch`, `Clamp_Hole_Dia`), lock `G1/8"` vs `M8×1.25`, publish `.f3d`, `.step`, and 2D PDF drawings | Makes CNC manufacturing one-click reproducible |
+| **2** | **Finalize CAD Drawings & Quote** | Native Fusion archive (`cool4all.f3d`) and AP214 STEP files (`Waterblock_base.step`, `Waterblock_lid.step`) are **uploaded** with `G1/8"` BSP ports locked; remaining: verify `X` symmetry / `52 mm` clamp pitch & add 2D PDF drawings | Makes CNC manufacturing one-click reproducible |
 | **3** | **Thermostatic Control (`W3230` / PID)** | Add an off-the-shelf `W3230` digital temperature controller or PID loop with waterproof `DS18B20`/NTC probes | Holds target water temp above dew point to cut condensation |
 | **4** | **MOSFET PWM Fan & Peltier Regulation** | Replace always-on switching with low-side MOSFET PWM control for quieter night operation | Reduces fan noise and thermal cycling stress on `TEC1-12706` |
 | **5** | **ESP32 / XIAO Smart Controller** | Add compact Wi-Fi microcontroller (`ESP32` or Seeed `XIAO`) for scheduling, sleep curves, and data logging | Automates CSV logging & remote setpoint tuning |

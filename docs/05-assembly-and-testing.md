@@ -30,13 +30,13 @@ Use this track for an immediate bench test using the **small cold-side finned he
 
 ## Track B — `v1` Sealed Custom CNC Water Block Build
 
-Use this track once `WaterBlock_Base.step` and `WaterBlock_Lid.step` have been machined and inspected.
+Use this track once [Waterblock_base.step](../hardware/cad/Waterblock_base.step) and [Waterblock_lid.step](../hardware/cad/Waterblock_lid.step) have been machined and inspected.
 
 ### Step 1 — Assemble & Seal the CNC Water Block (Dry, Off-Stack)
 1. **Deburr & inspect:** Wipe inside the `10 mm` serpentine channels and O-ring groove clean of any metal chips or oil. Confirm the bottom Peltier mating face is **bare As-Machined aluminum** (no anodizing, no scratches).
-2. **Seat the O-ring:** Lightly press the **`48 mm ID × 2.0 mm CS` NBR/silicone O-ring** into the `2.6 × 1.5 mm` groove. Verify it lies flat all the way around with zero twisting or pinching.
-3. **Bolt the lid down:** Set `WaterBlock_Lid` onto `WaterBlock_Base` and install the **`4× M3 × 12 mm` SS 304 socket-head screws** in a **criss-cross pattern**, tightening evenly until the lid seats metal-to-metal.
-4. **Install brass hose barbs:** Wrap **3–5 clockwise turns of PTFE thread seal tape** onto the male threads of both brass barbs (`G1/8"` or `M8 × 1.25` — matching the tapped lid). Hand-thread carefully to avoid cross-threading into aluminum, then snug lightly with a wrench (do not over-torque).
+2. **Seat the O-ring:** Lightly press the **`48 mm ID × 2.0 mm CS` NBR/silicone O-ring** into the `2.7 × 1.5 mm` groove. Verify it lies flat all the way around with zero twisting or pinching.
+3. **Bolt the lid down:** Set `Waterblock_lid` onto `Waterblock_base` and install the **`4× M3 × 12 mm` SS 304 socket-head screws** in a **criss-cross pattern**, tightening evenly until the lid seats metal-to-metal.
+4. **Install brass hose barbs:** Wrap **3–5 clockwise turns of PTFE thread seal tape** onto the male threads of both **`G1/8"` BSP** brass barbs. Hand-thread carefully to avoid cross-threading into aluminum, then snug lightly with a wrench (do not over-torque).
 5. **Push on silicone tubing:** Slide `6 mm` ID silicone tubing onto both `6 mm` barb tails (add zip ties or small hose clamps for overnight peace of mind).
 
 ### Step 2 — Mandatory Leak Test BEFORE Any Electronics!

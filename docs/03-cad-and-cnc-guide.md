@@ -1,6 +1,6 @@
 # 03 — CAD & CNC Machining Guide
 
-This guide walks through modeling the **2-piece 6061-T6 aluminum water block** in Autodesk Fusion from scratch, verifying fit against your physical hardware, and exporting clean `.step` files for 3-axis CNC machining.
+> **CAD files are now uploaded:** Download the ready-to-edit [cool4all.f3d](../hardware/cad/cool4all.f3d) and AP214 exports [Waterblock_base.step](../hardware/cad/Waterblock_base.step) / [Waterblock_lid.step](../hardware/cad/Waterblock_lid.step) directly from `hardware/cad/`. The step-by-step walkthrough below documents the initial parametric modeling baseline (`56×56 mm` draft); see [hardware/cad/README.md](../hardware/cad/README.md) and [hardware/cad/parameters.csv](../hardware/cad/parameters.csv) for exact as-exported dimensions (`64×56 mm` body, `52 mm` integrated clamp holes, and locked `G1/8"` BSP barb ports).
 
 See also: [hardware/cad/parameters.csv](../hardware/cad/parameters.csv) and [hardware/cad/README.md](../hardware/cad/README.md).
 
@@ -96,10 +96,12 @@ Measure these **three real-world values** before finalizing the CAD so the machi
 
 ## STEP Export & CNC Release Checklist
 
-- [ ] `Heatsink_Pitch`, `Clamp_Hole_Dia`, and `Port_Thread` measured and locked in `parameters.csv`.
-- [ ] **`Inspect → Interference`** returns **zero** interferences between `WaterBlock_Base` and `WaterBlock_Lid`.
-- [ ] Right-click `WaterBlock_Base` → Export **`.step`** as `hardware/cad/WaterBlock_Base.step`.
-- [ ] Right-click `WaterBlock_Lid` → Export **`.step`** as `hardware/cad/WaterBlock_Lid.step`.
-- [ ] Save native Fusion assembly as `hardware/cad/WaterBlock_Assembly.f3d`.
-- [ ] Export 2D PDF drawings calling out `Aluminum 6061-T6`, `As-Machined (NO Anodizing)`, `ISO 2768-m`, and exact tapped threads.
+- [x] `G1/8"` BSP barb port thread locked in `Waterblock_lid.step`.
+- [x] Exported `hardware/cad/Waterblock_base.step` (`1.81 MB`, AP214).
+- [x] Exported `hardware/cad/Waterblock_lid.step` (`0.91 MB`, AP214).
+- [x] Saved native Fusion archive `hardware/cad/cool4all.f3d` (`1.67 MB`).
+- [ ] **Verify `X`-axis symmetry** (`X = -30..+34 mm`, `+4 mm` extra wall on `+X`) in `cool4all.f3d`.
+- [ ] **Verify `Heatsink_Pitch` (`52.0 mm`)** against physical heatsink clamping holes.
+- [ ] Run **`Inspect → Interference`** in Fusion (`0` interferences expected).
+- [ ] Export 2D PDF drawings calling out `Aluminum 6061-T6`, `As-Machined (NO Anodizing)`, `ISO 2768-m`, and exact tapped threads (`4× M3×0.5`, `2× M4×0.7`, `2× G1/8"` BSP).
 - [ ] Upload STEP + 2D PDF to CNC instant quote using settings in [hardware/cad/README.md](../hardware/cad/README.md).

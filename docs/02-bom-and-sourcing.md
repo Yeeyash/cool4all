@@ -36,8 +36,8 @@ All figures below are synced directly from [hardware/bom/DIY_Peltier_Water_Coole
 
 | # | Part Name | Specification | Supplier / Fab | Ref | Qty | Unit (USD) | Total (USD) | Total (INR) | Notes / TODO |
 | :---: | :--- | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :--- |
-| 1 | CNC Water Block — Base Plate | Aluminum 6061-T6, As-Machined; `56×56×12 mm` + dual `6 mm` clamping tabs, 3-pass `10 mm` channels (`9 mm` D, `R2.5` fillets), O-ring groove (`2.6×1.5 mm`), `4× M3×0.5` | PCBWay (CNC) | `WaterBlock_Base.step` | 1 | `$22.00` | `$22.00` | `₹2,059` | `TODO`: Replace est. & add Quote ID |
-| 2 | CNC Water Block — Top Lid | Aluminum 6061-T6, As-Machined; `56×56×8 mm`, `4× M3` counterbores, `2× G1/8"` (or `M8×1.25`) tapped ports | PCBWay (CNC) | `WaterBlock_Lid.step` | 1 | `$16.00` | `$16.00` | `₹1,498` | `TODO`: Lock barb thread & add Quote ID |
+| 1 | CNC Water Block — Base Plate | Aluminum 6061-T6, As-Machined; `64×56×12 mm` body, 3-pass channels (`10/9/10 mm`, `9 mm` D), O-ring groove (`2.7×1.5 mm`), `4× M3×0.5`, `2× M4×0.7` | PCBWay (CNC) | `Waterblock_base.step` | 1 | `$22.00` | `$22.00` | `₹2,059` | CAD ready; `TODO`: verify pitch/symmetry & add Quote ID |
+| 2 | CNC Water Block — Top Lid | Aluminum 6061-T6, As-Machined; `64×56×8 mm`, `4× M3` counterbores, `2× Ø4.5` clamp holes, `2× G1/8"` BSP tapped ports | PCBWay (CNC) | `Waterblock_lid.step` | 1 | `$16.00` | `$16.00` | `₹1,498` | CAD ready (`G1/8"` locked); `TODO`: add Quote ID |
 
 ### 2. Thermal & Cooling (`Ordered / In Hand`)
 
@@ -63,7 +63,7 @@ All figures below are synced directly from [hardware/bom/DIY_Peltier_Water_Coole
 
 | # | Part Name | Specification | Status | Ref | Qty | Unit (USD) | Total (USD) | Total (INR) | Notes |
 | :---: | :--- | :--- | :--- | :--- | :---: | :---: | :---: | :---: | :--- |
-| 11 | Brass Hose Barb Fittings | `G1/8"` Male (or `M8×1.25`) to `6 mm` barbed tail, solid brass | **To Source Locally** | `BARB-G18-6MM` | 2 | `$1.85` | `$3.70` | `₹346` | Buy **before** exporting `WaterBlock_Lid.step` |
+| 11 | Brass Hose Barb Fittings | `G1/8"` BSP Male to `6 mm` barbed tail, solid brass | **To Source Locally** | `BARB-G18-6MM` | 2 | `$1.85` | `$3.70` | `₹346` | Matches `G1/8"` ports in `Waterblock_lid.step` |
 | 12 | Perimeter O-Ring | `48 mm ID × 2.0 mm CS`, 70A NBR or silicone | **To Source Locally** | `OR-48x2-NBR70` | 1 | `$0.40` | `$0.40` | `₹37` | `~25%` compression in `2.6×1.5 mm` groove |
 | 13 | M3 × 12 mm SHCS Bolts | ISO 4762 `M3×0.5`, `12 mm` length, SS 304 Allen | **To Source Locally** | `SHCS-M3x12-SS` | 4 | `$0.10` | `$0.40` | `₹37` | Clamps lid onto base over O-ring |
 | 17 | Assembly Consumables | PTFE thread seal tape, PVC electrical tape, nylon cable ties | Ordered / In Hand | `CONS-MISC-01` | 1 lot | `$1.00` | `$1.00` | `₹94` | Barb threads, dry splices, routing |

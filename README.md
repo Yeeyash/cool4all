@@ -1,6 +1,6 @@
 # Cool4All — Open-Source Thermoelectric Water-Cooled Mattress System
 
-![Status: Prototype / Pre-CNC Fab](https://img.shields.io/badge/status-prototype%20%2F%20pre--CNC%20fab-orange)
+![Status: CAD Complete / Pre-CNC Fab](https://img.shields.io/badge/status-CAD%20complete%20%2F%20pre--CNC%20fab-brightgreen)
 ![Power: 12V 10A SMPS](https://img.shields.io/badge/power-12V%2010A%20(120W)%20SMPS-blue)
 ![Cold Block: 6061-T6 CNC](https://img.shields.io/badge/cold%20block-6061--T6%202--piece%20CNC-lightgrey)
 ![Hardware License: CC BY-SA 4.0](https://img.shields.io/badge/hardware-CC%20BY--SA%204.0-green)
@@ -45,8 +45,8 @@ Most DIY Peltier builds stall on two hidden traps:
 | **Thermoelectric Module** | `1× TEC1-12706` (`40 × 40 × 3.8 mm`) | `12V DC`, `~6A` max (`~60W`), `~25–35W` est. net cooling (sealed block) |
 | **Power Supply** | VMG Gold `12V 10A` (`120W`) slim metal SMPS | `180–264V AC 50/60 Hz`, BIS marked; `~6.3A` load (`~63%` utilization) |
 | **Hot-Side Rejection** | Extruded aluminum heatsink (`~100×98×24 mm` ref.) + `12V` fan | `~90×90×25 mm` BOM ref. + wire guard (`TODO`: verify exact size w/ calipers) |
-| **Custom CNC Water Block** | `56 × 56 mm` 2-piece **Aluminum 6061-T6** (`As-Machined`) | `12 mm` base (`3 mm` floor) / `8 mm` lid; `3× 10 mm` channels (`9 mm` deep) |
-| **Sealing & Fasteners** | `48 mm ID × 2.0 mm CS` NBR/silicone O-ring + `4× M3×12` SS | `25.0%` compression; `2×` brass barbs (`G1/8"` or `M8×1.25`, **`TODO`** lock) |
+| **Custom CNC Water Block** | `64 × 56 mm` 2-piece **Aluminum 6061-T6** (`As-Machined`) | `12 mm` base (`3 mm` floor) / `8 mm` lid; `3×` channels (`10 / 9 / 10 mm`, `9 mm` deep) |
+| **Sealing & Fasteners** | `48 mm ID × 2.0 mm CS` NBR/silicone O-ring + `4× M3×12` SS | `25.0%` compression (`77.6%` fill); `2× G1/8"` BSP brass barbs to `6 mm` tubing |
 | **Circulation Pump** | `3V–6V DC` micro submersible (`130–220 mA`, `~1 W`) | `80–120 L/h`, `~7.5 mm` OD side outlet, `40–110 cm` max lift |
 | **Pump Power** | `LM2596` buck at `5.0V` *(rec.)* or spare `5V` USB | Temporary alt: `2×` identical pumps in series (stall/imbalance caveat) |
 | **Reservoir & Tubing** | `1.0L–1.5L` insulated PP tank + `~8–10 m` silicone coil | `6 mm` ID kink-resistant clear tubing; keep tank at mattress height |
@@ -98,7 +98,7 @@ Computed directly from [hardware/bom/DIY_Peltier_Water_Cooled_Bed_BOM.csv](hardw
 | **06 — Benchmarks & Logs** | [docs/06-benchmarks-and-test-logs.md](docs/06-benchmarks-and-test-logs.md) | Theoretical targets vs. `TBD` measured results & CSV schema |
 | **07 — Troubleshooting** | [docs/07-troubleshooting-and-faq.md](docs/07-troubleshooting-and-faq.md) | Fix-and-verify table & common maker FAQs |
 | **08 — Roadmap** | [docs/08-roadmap.md](docs/08-roadmap.md) | `v2` PID, ESP32/XIAO, MOSFET PWM, custom PCB & enclosure |
-| **CAD Spec & Params** | [hardware/cad/README.md](hardware/cad/README.md) · [parameters.csv](hardware/cad/parameters.csv) | Manufacturing callouts, PCBWay settings & Fusion parameters |
+| **CAD Files & Specs** | [hardware/cad/README.md](hardware/cad/README.md) · [cool4all.f3d](hardware/cad/cool4all.f3d) | Native Fusion archive, AP214 `.step` exports & `parameters.csv` |
 | **Log Template & Plotter** | [data/test_log_template.csv](data/test_log_template.csv) · [tools/plot_thermal_log.py](tools/plot_thermal_log.py) | Ready-to-log CSV schema & ΔT plotting script |
 | **Images Checklist** | [images/README.md](images/README.md) | Planned build photos and CAD renders |
 
@@ -115,7 +115,7 @@ cool4all/
 ├── .gitignore
 ├── hardware/
 │   ├── bom/                # DIY_Peltier_Water_Cooled_Bed_BOM.csv
-│   ├── cad/                # README.md, parameters.csv (+ TODO .step/.f3d/.pdf)
+│   ├── cad/                # cool4all.f3d, Waterblock_base.step, Waterblock_lid.step, parameters.csv, README.md
 │   └── diagrams/           # Self-contained SVG schematics
 ├── docs/                   # 01–08 build, physics, safety & troubleshooting guides
 ├── data/                   # test_log_template.csv
@@ -125,7 +125,7 @@ cool4all/
 
 ## Open-Source Fabrication Note
 
-The 2-piece CNC water block (`WaterBlock_Base.step` and `WaterBlock_Lid.step`) is designed for standard single-sided 3-axis CNC milling with **no tight-tolerance upcharges**, no anodizing, and standard `R2.5 mm` / `R1.5 mm` fillets—making it compatible with any local machine shop or online CNC service such as PCBWay. Exact PCBWay Quote IDs are marked `TODO` pending final caliper checks and thread selection (`G1/8"` vs `M8×1.25`).
+The 2-piece CNC water block ([Waterblock_base.step](hardware/cad/Waterblock_base.step) and [Waterblock_lid.step](hardware/cad/Waterblock_lid.step)) is modeled with **`G1/8"` BSP** barb ports and designed for standard single-sided 3-axis CNC milling with **no tight-tolerance upcharges** and no anodizing—making it compatible with any local machine shop or online CNC service such as PCBWay. Double-check the `X`-axis symmetry (`+4 mm` margin on `+X`) and `52 mm` heatsink clamping hole pitch against your physical heatsink before submitting; PCBWay Quote IDs remain marked `TODO`.
 
 ## License & Contributing
 
