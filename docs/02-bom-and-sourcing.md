@@ -4,6 +4,8 @@ All figures below are synced directly from [hardware/bom/DIY_Peltier_Water_Coole
 
 > **Honest pricing note:** CNC water block costs (`$38.00` / `₹3,557`) are **preliminary quote estimates** and **exclude** international shipping, customs duties/IGST, and courier clearance fees. Replace them once actual PCBWay Quote IDs are locked.
 
+![In-hand hardware components flatlay: VMG Gold 12V 10A SMPS, TEC1-12706, heatsink, fan + grill, fasteners/paste bag, 2x white DC micro pumps, clear tubing, and 3-core AC cord](../images/IMG_80602.jpg)
+
 ## Cost Summary
 
 ### By Subsystem

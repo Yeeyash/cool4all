@@ -1,6 +1,7 @@
 # Cool4All — Open-Source Thermoelectric Water-Cooled Mattress System
 
-![Status: CAD Complete / Pre-CNC Fab](https://img.shields.io/badge/status-CAD%20complete%20%2F%20pre--CNC%20fab-brightgreen)
+![Status: v0 Built & Tested](https://img.shields.io/badge/v0%20prototype-built%20%26%20tested-brightgreen)
+![Status: v1 CNC CAD Complete](https://img.shields.io/badge/v1%20CNC%20block-CAD%20complete%20%2F%20pre--fab-blue)
 ![Power: 12V 10A SMPS](https://img.shields.io/badge/power-12V%2010A%20(120W)%20SMPS-blue)
 ![Cold Block: 6061-T6 CNC](https://img.shields.io/badge/cold%20block-6061--T6%202--piece%20CNC-lightgrey)
 ![Hardware License: CC BY-SA 4.0](https://img.shields.io/badge/hardware-CC%20BY--SA%204.0-green)
@@ -8,9 +9,7 @@
 
 A reproducible, open-source closed-loop **Peltier water-cooled mattress chiller** powered by a `12V 10A` SMPS, circulating chilled water through silicone tubing using a **`~1 W` `3V–6V DC` micro pump** and a custom **2-piece 6061-T6 CNC aluminum water block** with wide `10 mm` serpentine channels.
 
-<!-- Add real hero photo/render here once uploaded to images/:
-![Assembled Cool4All system overview](images/cnc-block-exploded-render.png)
--->
+![Exploded CAD render of the Cool4All 2-piece CNC aluminum water block](images/cool4all_exploded.png)
 
 > **Safety First:** This build uses **230V AC mains wiring** on screw terminals alongside a water loop. Always read [docs/04-electrical-wiring-and-safety.md](docs/04-electrical-wiring-and-safety.md) before wiring anything. **Never** connect the unlabelled `3V–6V DC` mini submersible pump directly to `230V AC` or straight to the `12V` SMPS rail.
 
@@ -28,7 +27,32 @@ Most DIY Peltier builds stall on two hidden traps:
 
 ---
 
-## System Diagrams
+## Real Hardware & CAD Views
+
+### Build Progress & Proof-of-Concept (`v0` Completed)
+| Completed `v0` Bedside Test Rig | Dry Power-On Condensation Close-Up |
+| :---: | :---: |
+| ![Completed v0 submerged-fin prototype running beside mattress with clear cooling coil, reservoir container, and powered VMG Gold 12V 10A SMPS](images/v0-bedside-test-setup.jpg) | ![Macro close-up of cold-side aluminum heatsink fins showing condensation during the 2-minute dry power-on test](images/v0-condensation-closeup.jpg) |
+
+> **v0 test status:** Track A (`v0` submerged-fin rig) is **built and power-on tested** — the 2-minute dry test confirmed immediate fan spin, warm hot-side fins, and visible condensation on the cold side; the bedside water loop was assembled and powered with pumps running. *(Floor photo shows the initial test layout; for regular use, elevate the SMPS on a dry surface away from water and raise the reservoir to mattress height for better pump head. Quantitative `°C` / `ΔT` sensor logs remain **`TBD`** in [docs/06](docs/06-benchmarks-and-test-logs.md).)*
+
+### Heatsink Sandwich & In-Hand Hardware Kit
+| Heatsink–Peltier–Heatsink Sandwich | Bench Hardware Flatlay |
+| :---: | :---: |
+| ![Close-up side profile aligning the large heatsink, TEC1-12706 Peltier, and small cold-side heatsink](images/v0-heatsink-sandwich.jpg) | ![Actual hardware components: VMG Gold 12V 10A SMPS, TEC1-12706 Peltier, aluminum heatsink, axial fan and chrome guard, 2x 3V-6V DC mini submersible pumps, silicone tubing, fastener bag, and 3-core AC mains cable](images/IMG_80602.jpg) |
+
+### Autodesk Fusion Views (Water Block Assembly & Base)
+| Assembly X-Ray (Modeled Threads) | Base Plate (Channels & O-Ring Groove) |
+| :---: | :---: |
+| ![Translucent Fusion assembly view showing Waterblock_lid over Waterblock_base with modeled G1/8 inch threads](images/Screenshot%202026-12-30%20015823.png) | ![Isometric Fusion view of Waterblock_base showing 3-pass serpentine channels, O-ring groove, and tapped holes](images/Screenshot%202026-12-30%20020344.png) |
+
+| Base Plate (Top-Down Orthographic) | Top Lid (Barb Ports & Counterbores) |
+| :---: | :---: |
+| ![Top-down orthographic view of Waterblock_base](images/Screenshot%202026-12-30%20021005.png) | ![Top-down view of Waterblock_lid showing M3 counterbores, clamping holes, and diagonal G1/8 inch ports](images/Screenshot%202026-12-30%20020410.png) |
+
+---
+
+## System Diagrams (Illustrations)
 
 ### Hydronic Loop & Cooling Stack Cross-Section
 ![Closed-loop hydronic flow and cooling stack cross-section](hardware/diagrams/hydronic-flow-and-stack.svg)
@@ -43,8 +67,8 @@ Most DIY Peltier builds stall on two hidden traps:
 | Parameter | Specification | Notes |
 | :--- | :--- | :--- |
 | **Thermoelectric Module** | `1× TEC1-12706` (`40 × 40 × 3.8 mm`) | `12V DC`, `~6A` max (`~60W`), `~25–35W` est. net cooling (sealed block) |
-| **Power Supply** | VMG Gold `12V 10A` (`120W`) slim metal SMPS | `180–264V AC 50/60 Hz`, BIS marked; `~6.3A` load (`~63%` utilization) |
-| **Hot-Side Rejection** | Extruded aluminum heatsink (`~100×98×24 mm` ref.) + `12V` fan | `~90×90×25 mm` BOM ref. + wire guard (`TODO`: verify exact size w/ calipers) |
+| **Power Supply** | VMG Gold `12V 10A` (`120W`) slim metal SMPS | `180–265V AC 50/60 Hz` label, BIS marked; `~6.3A` load (`~63%` utilization) |
+| **Hot-Side Rejection** | Extruded aluminum heatsink (`~100×98×24 mm` ref.) + `CJY` `12V` fan | `~90×90×25 mm` BOM ref. + wire guard (`TODO`: verify exact size w/ calipers) |
 | **Custom CNC Water Block** | `64 × 56 mm` 2-piece **Aluminum 6061-T6** (`As-Machined`) | `12 mm` base (`3 mm` floor) / `8 mm` lid; `3×` channels (`10 / 9 / 10 mm`, `9 mm` deep) |
 | **Sealing & Fasteners** | `48 mm ID × 2.0 mm CS` NBR/silicone O-ring + `4× M3×12` SS | `25.0%` compression (`77.6%` fill); `2× G1/8"` BSP brass barbs to `6 mm` tubing |
 | **Circulation Pump** | `3V–6V DC` micro submersible (`130–220 mA`, `~1 W`) | `80–120 L/h`, `~7.5 mm` OD side outlet, `40–110 cm` max lift |
@@ -100,7 +124,7 @@ Computed directly from [hardware/bom/DIY_Peltier_Water_Cooled_Bed_BOM.csv](hardw
 | **08 — Roadmap** | [docs/08-roadmap.md](docs/08-roadmap.md) | `v2` PID, ESP32/XIAO, MOSFET PWM, custom PCB & enclosure |
 | **CAD Files & Specs** | [hardware/cad/README.md](hardware/cad/README.md) · [cool4all.f3d](hardware/cad/cool4all.f3d) | Native Fusion archive, AP214 `.step` exports & `parameters.csv` |
 | **Log Template & Plotter** | [data/test_log_template.csv](data/test_log_template.csv) · [tools/plot_thermal_log.py](tools/plot_thermal_log.py) | Ready-to-log CSV schema & ΔT plotting script |
-| **Images Checklist** | [images/README.md](images/README.md) | Planned build photos and CAD renders |
+| **Images & Renders** | [images/README.md](images/README.md) | Real hardware photo, Fusion screenshots & remaining photo checklist |
 
 ---
 
@@ -120,7 +144,7 @@ cool4all/
 ├── docs/                   # 01–08 build, physics, safety & troubleshooting guides
 ├── data/                   # test_log_template.csv
 ├── tools/                  # plot_thermal_log.py & requirements.txt
-└── images/                 # Planned photos/renders checklist
+└── images/                 # Real hardware photo, Fusion screenshots, exploded render & README.md
 ```
 
 ## Open-Source Fabrication Note

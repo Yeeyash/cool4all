@@ -4,7 +4,7 @@ Once **v1** (sealed 2-piece CNC water block + manual SMPS power) is fabricated, 
 
 | Priority | Upgrade | Description | Open Hardware Benefit |
 | :---: | :--- | :--- | :--- |
-| **1** | **Benchmarks & Real Thermal Logs** | Complete `v0` and `v1` overnight runs and publish CSV logs + Delta-T plots via `tools/plot_thermal_log.py` | Validates real-world cooling vs. theoretical targets |
+| **1** | **v0 Build Complete — Add Sensor Logs** | **Done:** `v0` built, dry condensation test passed, bedside water loop powered. **Remaining:** record quantitative `°C` / `ΔT` sensor CSV logs & plot with `tools/plot_thermal_log.py` | Replaces `TBD` cells with measured cooling curves |
 | **2** | **Finalize CAD Drawings & Quote** | Native Fusion archive (`cool4all.f3d`) and AP214 STEP files (`Waterblock_base.step`, `Waterblock_lid.step`) are **uploaded** with `G1/8"` BSP ports locked; remaining: verify `X` symmetry / `52 mm` clamp pitch & add 2D PDF drawings | Makes CNC manufacturing one-click reproducible |
 | **3** | **Thermostatic Control (`W3230` / PID)** | Add an off-the-shelf `W3230` digital temperature controller or PID loop with waterproof `DS18B20`/NTC probes | Holds target water temp above dew point to cut condensation |
 | **4** | **MOSFET PWM Fan & Peltier Regulation** | Replace always-on switching with low-side MOSFET PWM control for quieter night operation | Reduces fan noise and thermal cycling stress on `TEC1-12706` |

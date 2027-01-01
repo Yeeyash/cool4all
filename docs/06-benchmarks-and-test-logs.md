@@ -1,6 +1,21 @@
 # 06 — Benchmarks & Test Logs
 
-> **Honest reporting policy:** No physical temperature runs have been recorded in this repository yet. **Expected Design Targets** below are theoretical physics/estimation ranges based on a single `TEC1-12706` (`~20–30 W` net cooling in `v0`, `~25–35 W` with a sealed cold block). **Measured Test Data** stays explicitly `TBD` until real sensor logs are committed.
+> **Honest reporting policy:** **Qualitative power-on testing for `v0` is complete** (see milestone log below), but **no quantitative digital thermometer or multimeter CSV runs have been recorded yet**. **Expected Design Targets** remain theoretical ranges; **Measured Test Data (`°C` / `V` / `A`)** stays explicitly `TBD` until sensor logs are committed.
+
+---
+
+## Completed `v0` Prototype Milestones *(Qualitative — Verified From Build Footage)*
+
+| Milestone | Track | Verified Outcome | Quantitative Sensors |
+| :--- | :---: | :--- | :---: |
+| **M1 — 2-Minute Dry Power-On Test** | `v0` | **Passed** — fan spun immediately, hot-side heatsink warmed up, cold-side heatsink cooled rapidly and formed **visible condensation** | `TBD` (no probe used) |
+| **M2 — Reservoir Lid & Water Loop Assembly** | `v0` | **Passed** — reservoir lid cut/melted to seat cold fins, tubing routed across mattress, pumps submerged & powered alongside VMG Gold SMPS | `TBD` (no probe used) |
+
+| M1 Dry Condensation Close-Up | M2 Bedside Prototype Floor Test |
+| :---: | :---: |
+| ![Macro close-up of cold-side heatsink condensation during 2-minute dry test](../images/v0-condensation-closeup.jpg) | ![Completed v0 prototype powered next to mattress with clear silicone coil](../images/v0-bedside-test-setup.jpg) |
+
+*(Note: raw build videos are kept offline and not committed to the repository. For sustained overnight runs, keep the SMPS elevated off the floor away from water and raise the reservoir closer to mattress height.)*
 
 ---
 
@@ -24,7 +39,7 @@ Replace `TBD` cells only with actual sensor-recorded readings (digital probe the
 
 | Date / Run ID | Track (`v0` / `v1`) | Ambient (`°C`) | Reservoir Start → Steady (`°C`) | Block Out (`°C`) | Bed Surface (`°C`) | Steady ΔT (`°C`) | SMPS (`V` / `A`) | Pump Power & Tubing Length | Status / Notes |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :--- | :--- |
-| `RUN-001` | `v0` | `TBD` | `TBD` | `TBD` | `TBD` | `TBD` | `TBD` | `TBD` | Not yet tested |
+| `RUN-001` | `v0` | `TBD` | `TBD` | `TBD` | `TBD` | `TBD` | `TBD` | `TBD` | Qualitative M1/M2 done; probe log pending |
 | `RUN-002` | `v1` | `TBD` | `TBD` | `TBD` | `TBD` | `TBD` | `TBD` | `TBD` | Pending CNC fab |
 | `RUN-003` | `v1` | `TBD` | `TBD` | `TBD` | `TBD` | `TBD` | `TBD` | `TBD` | Pending CNC fab |
 

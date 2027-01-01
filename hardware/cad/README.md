@@ -13,6 +13,18 @@ This directory holds the native Autodesk Fusion assembly, fabrication-ready STEP
 | `Waterblock_base_Drawing.pdf` | 2D PDF Drawing | — | `TODO` | Recommended 2D callout drawing (thread depths, finish, general tolerance) for CNC shop |
 | `Waterblock_lid_Drawing.pdf` | 2D PDF Drawing | — | `TODO` | Recommended 2D callout drawing (`G1/8"` BSP ports & M3 counterbores) for CNC shop |
 
+## Visual Preview
+
+![Exploded CAD render of Waterblock_lid and Waterblock_base](../../images/cool4all_exploded.png)
+
+| Fusion Assembly X-Ray (`Threads: Modeled`) | Base Plate (Isometric) |
+| :---: | :---: |
+| ![Fusion translucent assembly showing modeled G1/8 inch threads](../../images/Screenshot%202026-12-30%20015823.png) | ![Fusion isometric view of Waterblock_base](../../images/Screenshot%202026-12-30%20020344.png) |
+
+| Base Plate (Top-Down Orthographic) | Top Lid (Top-Down) |
+| :---: | :---: |
+| ![Fusion top-down view of Waterblock_base](../../images/Screenshot%202026-12-30%20021005.png) | ![Fusion top-down view of Waterblock_lid](../../images/Screenshot%202026-12-30%20020410.png) |
+
 ## As-Exported Geometry Summary *(Verified From STEP Files)*
 
 All values below were read directly from `Waterblock_base.step` and `Waterblock_lid.step` (`ISO-10303-21`, `AUTOMOTIVE_DESIGN AP214`, millimeters, exported via Autodesk Translation Framework `v15.17.0.0`):

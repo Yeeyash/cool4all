@@ -4,6 +4,12 @@
 
 See also: [hardware/cad/parameters.csv](../hardware/cad/parameters.csv) and [hardware/cad/README.md](../hardware/cad/README.md).
 
+![Exploded render of the finished 2-piece CNC aluminum water block](../images/cool4all_exploded.png)
+
+| Fusion Assembly View (Base + Translucent Lid) | Base Channels (Isometric) | Lid Top View (`G1/8"` Ports) |
+| :---: | :---: | :---: |
+| ![Fusion assembly view showing Waterblock_lid over Waterblock_base](../images/Screenshot%202026-12-30%20015823.png) | ![Isometric view of Waterblock_base serpentine channels](../images/Screenshot%202026-12-30%20020344.png) | ![Top view of Waterblock_lid](../images/Screenshot%202026-12-30%20020410.png) |
+
 ## Pre-Modeling Caliper Checklist (`TODO`)
 
 Measure these **three real-world values** before finalizing the CAD so the machined block bolts straight onto your kit with zero drilling:

@@ -3,7 +3,11 @@
 > **CRITICAL MAINS & WATER WARNING**
 > This build connects **230V AC household mains** to exposed screw terminals on a metal SMPS right beside a water-cooled loop. Always **unplug from the wall** before wiring, adjusting screws, inspecting the Peltier, or reaching into the reservoir tank. Keep the SMPS **elevated and completely dry** away from tubing and splashes.
 
-Visual schematic: [hardware/diagrams/electrical-wiring-diagram.svg](../hardware/diagrams/electrical-wiring-diagram.svg)
+### Actual Hardware Reference (SMPS Terminals & Unlabelled DC Pumps)
+![Actual hardware layout showing VMG Gold 12V 10A SMPS AC 3-screw and DC 4-screw terminals alongside the two unlabelled white 3V-6V DC micro submersible pumps](../images/IMG_80602.jpg)
+
+### Illustrated Wiring Schematic
+![Complete AC-to-DC electrical wiring diagram](../hardware/diagrams/electrical-wiring-diagram.svg)
 
 ---
 

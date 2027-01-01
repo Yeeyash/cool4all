@@ -4,6 +4,8 @@ Two build tracks are documented here so you can validate cooling **today** with 
 
 > **Before starting:** Complete the 3-second Peltier polarity test and confirm your pump power option in [04 — Electrical Wiring & Safety](04-electrical-wiring-and-safety.md).
 
+![Actual hardware components ready for assembly](../images/IMG_80602.jpg)
+
 ---
 
 ## Shared Cooling Stack Assembly (Both Tracks)
@@ -16,9 +18,15 @@ Two build tracks are documented here so you can validate cooling **today** with 
 
 ---
 
-## Track A — `v0` No-Water-Block Submerged-Fin Test Rig
+## Track A — `v0` No-Water-Block Submerged-Fin Test Rig *(Built & Tested)*
 
 Use this track for an immediate bench test using the **small cold-side finned heatsink** included in typical Peltier kits.
+
+| Heatsink Sandwich Alignment | Completed Bedside Prototype Test |
+| :---: | :---: |
+| ![Side profile aligning large heatsink, TEC1-12706 Peltier, and small cold heatsink](../images/v0-heatsink-sandwich.jpg) | ![v0 prototype powered beside mattress with cooling coil and black reservoir container](../images/v0-bedside-test-setup.jpg) |
+
+*(Tip from the `v0` build: measuring the small heatsink base and using a soldering iron to melt/cut a snug rectangular opening works cleanly on thin polypropylene container lids—ventilate the room while doing so.)*
 
 1. **Paste cold side:** Spread a thin even layer of `GD66` paste on the Peltier's **COLD** face and seat the small heatsink flat-side down (fins facing up).
 2. **Install insulating washers:** Place the **2 black plastic insulating washers** under the heads of the 2 long clamping screws before threading them through the small heatsink into the large heatsink. Tighten evenly until snug.
@@ -31,6 +39,8 @@ Use this track for an immediate bench test using the **small cold-side finned he
 ## Track B — `v1` Sealed Custom CNC Water Block Build
 
 Use this track once [Waterblock_base.step](../hardware/cad/Waterblock_base.step) and [Waterblock_lid.step](../hardware/cad/Waterblock_lid.step) have been machined and inspected.
+
+![Exploded CAD view of the 2-piece CNC aluminum water block](../images/cool4all_exploded.png)
 
 ### Step 1 — Assemble & Seal the CNC Water Block (Dry, Off-Stack)
 1. **Deburr & inspect:** Wipe inside the `10 mm` serpentine channels and O-ring groove clean of any metal chips or oil. Confirm the bottom Peltier mating face is **bare As-Machined aluminum** (no anodizing, no scratches).
@@ -66,9 +76,9 @@ Micro `3V–6V DC` pumps have only **`40–110 cm` max lift**. Poor placement ca
 
 Keep the **VMG Gold SMPS elevated and dry** away from the tank before powering on.
 
-- [ ] **Stage 1 — 2-Minute Dry Bench Test *(Track A: bare small heatsink; Track B: drained block)*:**
+- [x] **Stage 1 — 2-Minute Dry Bench Test *(Track A verified: fan spins, hot side warms, cold side cools with visible condensation)*:**
   Power on SMPS. Fan spins immediately; large heatsink warms up within ~1 minute; cold side turns noticeably cool. *(If cold side gets hot, power off immediately—Peltier polarity is reversed!)*
-- [ ] **Stage 2 — 15-Minute Insulated Tank Test *(no mattress coil load)*:**
+- [ ] **Stage 2 — 15-Minute Insulated Tank Test *(no mattress coil load — quantitative log `TBD`)*:**
   Run pump + Peltier circulating through `1.0L–1.5L` insulated water. Log ambient and tank water temperatures using [data/test_log_template.csv](../data/test_log_template.csv). Verify SMPS stays only mildly warm and zero leaks/drips appear.
-- [ ] **Stage 3 — Full Mattress Loop Test *(15–20+ minutes loaded)*:**
+- [ ] **Stage 3 — Full Mattress Loop Test *(Track A assembled & powered; quantitative `°C` / overnight test `TBD`)*:**
   Attach full mattress coil, purge air bubbles, inspect every joint for leaks/condensation, and lie on the pad to evaluate comfort and record steady-state temperatures.

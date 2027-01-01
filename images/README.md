@@ -1,27 +1,30 @@
 # Images & CAD Renders
 
-Drop real build photos and CAD renders in this folder using the standardized filenames below so relative links across `README.md` and `docs/` stay clean and organized.
+Real hardware photographs, build-milestone video stills *(raw videos are kept offline and not uploaded)*, Autodesk Fusion screenshots, and exploded CAD renders used across [README.md](../README.md), `docs/`, and [hardware/cad/README.md](../hardware/cad/README.md).
 
-> **Status:** No real photos or CAD renders are committed yet. Avoid embedding missing image files so Markdown pages never display broken image icons. Uncomment placeholder embeds below only after uploading the matching file.
+## Present Assets
 
-## Planned Asset Checklist (`TODO`)
+| Filename | Type | Size | Shows | Where Used |
+| :--- | :--- | :---: | :--- | :--- |
+| [cool4all_exploded.png](cool4all_exploded.png) | CAD Render | `244 KB` | Isometric exploded view of `Waterblock_lid` + `Waterblock_base` with dashed alignment lines | `README.md`, `hardware/cad/README.md`, `docs/03`, `docs/05` |
+| [v0-bedside-test-setup.jpg](v0-bedside-test-setup.jpg) | Build Still | `246 KB` | Completed `v0` submerged-fin prototype running beside mattress with clear cooling coil, black reservoir container & powered VMG Gold SMPS | `README.md`, `docs/05`, `docs/06` |
+| [v0-condensation-closeup.jpg](v0-condensation-closeup.jpg) | Build Still | `76 KB` | Macro close-up of cold-side heatsink fins showing condensation during the 2-minute dry power-on test | `README.md`, `docs/06` |
+| [v0-heatsink-sandwich.jpg](v0-heatsink-sandwich.jpg) | Build Still | `130 KB` | Side profile aligning large heatsink, `TEC1-12706` Peltier, and small cold-side heatsink | `README.md`, `docs/05` |
+| [IMG_80602.jpg](IMG_80602.jpg) | IRL Photo | `2.33 MB` | Overhead flatlay: VMG Gold `12V 10A` SMPS, `TEC1-12706`, heatsink, `CJY` fan + guard, fastener bag, `2×` white `3V–6V DC` pumps, clear tubing, 3-core AC cord | `README.md`, `docs/02`, `docs/04`, `docs/05` |
+| [Screenshot 2026-12-30 015823.png](Screenshot%202026-12-30%20015823.png) | Fusion Screenshot | `807 KB` | Translucent assembly view (`Units: mm, g`, `Threads: Modeled`), `G1/8"` helical threads, alignment sketch | `README.md`, `hardware/cad/README.md`, `docs/03` |
+| [Screenshot 2026-12-30 020344.png](Screenshot%202026-12-30%20020344.png) | Fusion Screenshot | `368 KB` | Isometric view of `Waterblock_base` (`3`-pass serpentine channels, O-ring groove, tapped holes) | `README.md`, `hardware/cad/README.md`, `docs/03` |
+| [Screenshot 2026-12-30 020410.png](Screenshot%202026-12-30%20020410.png) | Fusion Screenshot | `79 KB` | Top-down view of `Waterblock_lid` (`4× M3` counterbores, `2× Ø4.5 mm` holes, diagonal `G1/8"` ports) | `README.md`, `hardware/cad/README.md`, `docs/03` |
+| [Screenshot 2026-12-30 021005.png](Screenshot%202026-12-30%20021005.png) | Fusion Screenshot | `161 KB` | Top-down orthographic view of `Waterblock_base` (`+4 mm` `+X` margin clearly visible) | `README.md`, `hardware/cad/README.md` |
 
-| Filename | Type | Status | What It Should Show |
+## Remaining Planned Photos (`TODO`)
+
+| Suggested Filename | Type | Status | What It Should Show |
 | :--- | :--- | :---: | :--- |
-| `bench-layout-v0.jpg` | Photo | `TODO` | Full `v0` submerged-fin test rig layout on dry bench (tank, heatsink, VMG Gold SMPS, tubing) |
-| `pump-closeup.jpg` | Photo | `TODO` | Unlabelled `3V–6V DC` white mini submersible pump closeup showing side outlet (`~7.5 mm OD`) & bare red/black leads |
-| `smps-wiring-closeup.jpg` | Photo | `TODO` | Close-up of VMG Gold `12V 10A` SMPS 3-screw AC (`L/N/Earth`) vs 4-screw DC (`+V/-V`) terminations (unplugged) |
-| `cnc-block-exploded-render.png` | CAD Render | `TODO` | Exploded Autodesk Fusion render: `WaterBlock_Lid`, brass barbs, `48×2` O-ring, `M3×12` bolts, `WaterBlock_Base` |
-| `fusion-wireframe-channels.png` | CAD Screenshot | `TODO` | Top-down Fusion view showing `3× 10 mm` serpentine channels, `3 mm` ribs, `R2.5` fillets, and O-ring groove |
-| `assembled-leak-test.jpg` | Photo | `TODO` | Assembled `v1` CNC water block running 15–30 min leak test on dry paper towels (before mounting on Peltier) |
-| `mattress-coil-setup.jpg` | Photo | `TODO` | Clear silicone tubing coiled on mattress with reservoir positioned at bedside height |
+| `v0-sensor-readings.jpg` | Photo | `TODO` | Digital probe thermometer / multimeter reading during `v0` Stage 2/3 run |
+| `assembled-leak-test.jpg` | Photo | `TODO` | Machined `v1` CNC water block running 15–30 min leak test on dry paper towels |
+| `v1-overnight-setup.jpg` | Photo | `TODO` | Final `v1` setup with elevated dry SMPS and reservoir leveled at mattress height |
 
-## Adding Images to `README.md`
+## Formatting Notes
 
-Once a real file is added here, replace the corresponding HTML comment in [README.md](../README.md) with a clean relative embed, for example:
-
-```markdown
-![Exploded view of the 2-piece CNC aluminum water block](images/cnc-block-exploded-render.png)
-```
-
-Keep image sizes reasonable (`< 2 MB` each; JPEG for photos, PNG for CAD screenshots/renders) and check that no personal metadata, addresses, or unrelated items appear in frame.
+- URL-encode spaces in Markdown links/embeds (e.g., `%20`) so links resolve identically on GitHub, VS Code, and local linters.
+- Keep new images `< 2 MB` where practical and verify no personal data, addresses, or unrelated items appear in frame.
